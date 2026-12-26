@@ -1,2 +1,0 @@
-# 30andflirty
-Bursdagsplanlegger
